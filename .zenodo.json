@@ -1,0 +1,41 @@
+{
+  "title": "Groundwater analysis from 2016 in Kwale, Kenya",
+  "description": "<p>The goal of grdwtrsmpkwale is to provide datasets for research and planning of water and solid waste management in Kwale, Kenya. This package includes water analysis data collected in 2016 combined with the geospatial data from the collection points.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/grdwtrsmpkwale/\">https://openwashdata.github.io/grdwtrsmpkwale/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Loos, Sebastian Camilo",
+      "orcid": "0000-0002-8830-1734"
+    },
+    {
+      "name": "Zhong, Mian",
+      "orcid": "0009-0009-4546-7214"
+    },
+    {
+      "name": "Hope, Rob"
+    },
+    {
+      "name": "Schöbitz, Lars",
+      "orcid": "0000-0003-2196-5015"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "groundwater", "water quality", "Kwale", "Kenya"],
+  "version": "0.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/grdwtrsmpkwale",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/grdwtrsmpkwale/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

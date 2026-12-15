@@ -211,3 +211,6 @@ UPC - The Departement of Civil Enginyering de la Universitat Politecnica
 de Catalunya GHS - Grupo de Hidrologia Subterranea
 
 Published by openwashdata, <https://openwashdata.org>.
+
+The schema.org metadata of the package, in machine readable form, are at
+[metadata.jsonld](https://openwashdata.github.io/grdwtrsmpkwale/metadata.jsonld).

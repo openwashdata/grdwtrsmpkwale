@@ -4597,3 +4597,6 @@ de Catalunya GHS - Grupo de Hidrologia Subterranea
 [^1]: <https://metadata.bgs.ac.uk/geonetwork/srv/eng/catalog.search#/metadata/50cdcbae-bc14-628b-e054-002128a47908>
 
 Published by openwashdata, <https://openwashdata.org>.
+
+The schema.org metadata of the package, in machine readable form, are at
+[metadata.jsonld](https://openwashdata.github.io/grdwtrsmpkwale/metadata.jsonld).
